@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day Invitation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            text-align: center;
+            padding-top: 50px;
+        }
+        h1 {
+            color: #ff4f58;
+        }
+        .btn {
+            padding: 10px 20px;
+            margin: 20px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .yes-btn {
+            background-color: #ff4f58;
+            color: white;
+        }
+        .no-btn {
+            background-color: #d3d3d3;
+            color: black;
+        }
+        .response {
+            display: none;
+            margin-top: 30px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Will you be my Valentine?</h1>
+    <button class="btn yes-btn" onclick="handleResponse(true)">Yes</button>
+    <button class="btn no-btn" onclick="handleResponse(false)">No</button>
+
+    <div class="response" id="response"></div>
+
+    <script>
+        function handleResponse(answer) {
+            const responseDiv = document.getElementById("response");
+            
+            if (answer) {
+                responseDiv.innerHTML = "Yay! Thank you for saying yes Kush! We will let Rish know you’ve graciously accepted his Valentine’s invitation. Wishing you a wonderful day! 😊 ❤️";
+            } else {
+                responseDiv.innerHTML = "Thank you for your honesty! We will let Rish know you’ve graciously accepted his Valentine’s invitation. Wishing you a wonderful day! 😊";
+            }
+            
+            responseDiv.style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
